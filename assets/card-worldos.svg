@@ -1,0 +1,26 @@
+<svg width="580" height="215" viewBox="0 0 580 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c3Bg" x1="0" y1="0" x2="580" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0c1d"/>
+      <stop offset="100%" stop-color="#151332"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="577" height="212" rx="18" fill="url(#c3Bg)" stroke="#6366f1" stroke-opacity="0.42" stroke-width="1.5"/>
+  <rect x="24" y="22" width="136" height="24" rx="12" fill="#6366f1" fill-opacity="0.2" stroke="#818cf8" stroke-opacity="0.5"/>
+  <text x="92" y="38" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace, monospace" font-size="11" font-weight="700">INTERACTIVE WEB</text>
+  <text x="556" y="38" text-anchor="end" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="11" font-weight="700">OPEN SOURCE</text>
+
+  <text x="24" y="84" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="25" font-weight="800">world-Os</text>
+  <text x="24" y="112" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Browser-based OS-style workspace experiment exploring</text>
+  <text x="24" y="132" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">interactive windowing &amp; modular JavaScript UIs.</text>
+
+  <g font-family="ui-monospace, monospace" font-size="11" font-weight="600">
+    <rect x="24" y="160" width="98" height="26" rx="7" fill="#17193d" stroke="#818cf8" stroke-opacity="0.4"/>
+    <text x="73" y="177" text-anchor="middle" fill="#c7d2fe">JavaScript</text>
+    <rect x="130" y="160" width="94" height="26" rx="7" fill="#17193d" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <text x="177" y="177" text-anchor="middle" fill="#ddd6fe">Web UI</text>
+    <rect x="232" y="160" width="104" height="26" rx="7" fill="#17193d" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="284" y="177" text-anchor="middle" fill="#a5f3fc">Desktop UX</text>
+    <text x="556" y="178" text-anchor="end" fill="#818cf8" font-size="12">View Repo →</text>
+  </g>
+</svg>

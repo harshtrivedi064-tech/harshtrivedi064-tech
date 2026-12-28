@@ -1,0 +1,22 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050712"/>
+      <stop offset="50%" stop-color="#0e1230"/>
+      <stop offset="100%" stop-color="#050712"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="117" rx="18" fill="url(#fGrad)" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M0 32 Q 300 68 600 32 T 1200 32" stroke="url(#fLine)" stroke-width="1.5" fill="none"/>
+  <text x="600" y="66" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2">
+    GRADIENT DESCENDANTS — ENGINEER THE FUTURE
+  </text>
+  <text x="600" y="92" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">
+    https://gradient-descendants.vercel.app  •  Open for Collaborations, Hackathons &amp; R&amp;D
+  </text>
+</svg>
