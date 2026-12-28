@@ -77,10 +77,16 @@
 
 <div align="center">
 
-<p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=harshtrivedi064-tech&show_icons=true&hide_border=true&bg_color=070915&title_color=22d3ee&icon_color=8b5cf6&text_color=e2e8f0&ring_color=8b5cf6" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshtrivedi064-tech&layout=compact&hide_border=true&bg_color=070915&title_color=22d3ee&text_color=e2e8f0" alt="Top Languages" />
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/github-stats.svg" alt="Harsh Trivedi GitHub Stats" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/top-langs.svg" alt="Most Used Languages" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <p>
   <img src="https://streak-stats.demolab.com?user=harshtrivedi064-tech&hide_border=true&background=070915&stroke=8b5cf6&ring=22d3ee&fire=a855f7&currStreakLabel=22d3ee&sideLabels=e2e8f0&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
