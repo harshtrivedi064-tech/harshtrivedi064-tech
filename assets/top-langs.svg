@@ -13,29 +13,29 @@
 
   <g transform="translate(26, 56)" clip-path="url(#barClip)">
     <rect x="0" y="0" width="443" height="9" fill="#1e293b"/>
-    <rect x="0.0" y="0" width="298.6" height="9" fill="#38bdf8"/>
-      <rect x="298.6" y="0" width="61.1" height="9" fill="#facc15"/>
-      <rect x="359.7" y="0" width="31.9" height="9" fill="#a855f7"/>
-      <rect x="391.6" y="0" width="28.4" height="9" fill="#fb7185"/>
-      <rect x="420.0" y="0" width="21.7" height="9" fill="#34d399"/>
-      <rect x="441.7" y="0" width="4.0" height="9" fill="#f97316"/>
+    <rect x="0.0" y="0" width="308.3" height="9" fill="#38bdf8"/>
+      <rect x="308.3" y="0" width="56.7" height="9" fill="#facc15"/>
+      <rect x="365.0" y="0" width="30.1" height="9" fill="#a855f7"/>
+      <rect x="395.2" y="0" width="26.1" height="9" fill="#fb7185"/>
+      <rect x="421.3" y="0" width="19.9" height="9" fill="#34d399"/>
+      <rect x="441.2" y="0" width="4.0" height="9" fill="#f97316"/>
   </g>
 
   <circle cx="31" cy="94" r="4.5" fill="#38bdf8"/>
   <text x="44" y="98" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">TypeScript</text>
-  <text x="232" y="98" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">67.4%</text>
+  <text x="232" y="98" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">69.6%</text>
   <circle cx="267" cy="94" r="4.5" fill="#facc15"/>
   <text x="280" y="98" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">JavaScript</text>
-  <text x="468" y="98" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">13.8%</text>
+  <text x="468" y="98" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">12.8%</text>
   <circle cx="31" cy="124" r="4.5" fill="#a855f7"/>
   <text x="44" y="128" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">CSS</text>
-  <text x="232" y="128" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">7.2%</text>
+  <text x="232" y="128" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">6.8%</text>
   <circle cx="267" cy="124" r="4.5" fill="#fb7185"/>
   <text x="280" y="128" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">HTML</text>
-  <text x="468" y="128" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">6.4%</text>
+  <text x="468" y="128" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">5.9%</text>
   <circle cx="31" cy="154" r="4.5" fill="#34d399"/>
   <text x="44" y="158" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Python</text>
-  <text x="232" y="158" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">4.9%</text>
+  <text x="232" y="158" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">4.5%</text>
   <circle cx="267" cy="154" r="4.5" fill="#f97316"/>
   <text x="280" y="158" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Java</text>
   <text x="468" y="158" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">0.3%</text>
